@@ -1,5 +1,5 @@
-Небольшой показ возможностей игры:
-При запуске вас встречает стартовая страница:
+## A little showing of current features:
+At the main page you can write your name and start a game. Or connect to other games:
 ![image](https://user-images.githubusercontent.com/115464939/208535015-ae798220-208c-4d27-8034-761b839fa82b.png)
 
 Системы авторизации нормальной пока нет, но можно ввести логин и начать новую игру.
